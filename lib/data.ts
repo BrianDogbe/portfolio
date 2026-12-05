@@ -82,7 +82,7 @@ export const projects: Project[] = [
       "Product pages with sizes, live stock and verified-buyer reviews",
       "Checkout by WhatsApp, so customers can order the way they already shop",
       "Admin dashboard for orders, inventory and products, with staff, manager and owner roles",
-      "Light and dark themes in the admin, and a My account page for customers",
+      "Light and dark themes in the admin, and a My account page where each admin can change their name, email and password",
       "Security built into the database with row-level security and server-checked prices",
     ],
     stack: ["Next.js", "TypeScript", "Supabase", "PostgreSQL", "Tailwind CSS", "Vercel"],

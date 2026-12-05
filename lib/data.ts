@@ -104,7 +104,7 @@ export const projects: Project[] = [
     slug: "skoolsync",
     name: "SkoolSync",
     kind: "client",
-    status: "Client project",
+    status: "Client project, in progress",
     summary:
       "School management for senior high schools in Ghana: students, scores, attendance, report cards, fees and timetables, with WASSCE grading.",
     problem:
@@ -235,7 +235,7 @@ export const experience = [
     points: [
       "Building Bite & Sips, a restaurant ordering platform with a customer site, kitchen display, rider app and admin portal",
       "Built Classy Luxe, an online store and admin dashboard for a fragrance retailer in Accra",
-      "Built SkoolSync, a multi-school management platform for senior high schools",
+      "Building SkoolSync, a multi-school management platform for senior high schools",
     ],
   },
   {

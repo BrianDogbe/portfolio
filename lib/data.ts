@@ -87,7 +87,6 @@ export const projects: Project[] = [
     ],
     stack: ["Next.js", "TypeScript", "Supabase", "PostgreSQL", "Tailwind CSS", "Vercel"],
     github: "https://github.com/BrianDogbe/classy-luxe",
-    live: "https://classy-luxe-three.vercel.app",
     coverIndex: 7,
     shots: [
       shot("classy-luxe", "1-home.webp", 1600, 747, "Home page"),

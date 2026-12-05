@@ -69,7 +69,7 @@ export default function HomePage() {
                     <path d="M4.5 7V5a3.5 3.5 0 0 1 7 0v2" fill="none" stroke="currentColor" strokeWidth="1.6" />
                     <rect x="3" y="7" width="10" height="7.5" rx="1.5" fill="currentColor" />
                   </svg>
-                  <span>classy-luxe-three.vercel.app</span>
+                  <span>Classy Luxe</span>
                 </div>
                 <div className="browser-spacer" />
               </div>

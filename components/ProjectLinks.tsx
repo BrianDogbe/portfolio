@@ -21,6 +21,11 @@ export function ProjectLinks({ project, showCaseStudy = true, tone = "light" }: 
       <a className={secondary} href={project.github} target="_blank" rel="noopener noreferrer">
         GitHub
       </a>
+      {project.live && (
+        <a className={secondary} href={project.live} target="_blank" rel="noopener noreferrer">
+          Live site
+        </a>
+      )}
     </div>
   );
 }

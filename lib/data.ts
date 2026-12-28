@@ -62,6 +62,7 @@ export const projects: Project[] = [
     ],
     stack: ["Next.js", "TypeScript", "Supabase", "PostgreSQL", "Tailwind CSS", "Zod"],
     github: "https://github.com/BrianDogbe/bite-and-sips",
+    live: "https://bite-and-sips.vercel.app",
     shots: [
       shot("bite-and-sips", "1-home.webp", 1600, 753, "Home page"),
       shot("bite-and-sips", "2-menu.webp", 1600, 599, "Menu with sections, search and price filter"),

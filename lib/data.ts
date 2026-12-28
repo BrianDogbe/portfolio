@@ -245,6 +245,7 @@ export const experience = [
       "Built front-end features and product pages for a business management platform with Next.js, React, TypeScript and Tailwind CSS",
       "Redesigned and restructured a client's business website, refined with the lead front-end engineer",
       "Worked in a team workflow with feature branches, pull requests and code review",
+      "Focused on responsive layouts, so pages worked well on phones as well as desktops",
     ],
   },
 ];

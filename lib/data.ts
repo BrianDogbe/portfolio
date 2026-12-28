@@ -261,10 +261,10 @@ export const skills = [
   { group: "Front end", items: ["React", "Next.js", "Vite", "Tailwind CSS", "shadcn/ui", "Recharts"] },
   {
     group: "Back end and data",
-    items: ["Node.js", "Express", "Fastify", "Socket.IO", "REST APIs", "PostgreSQL", "Supabase", "Firebase"],
+    items: ["Node.js", "Express", "REST APIs", "PostgreSQL", "Supabase", "Firebase"],
   },
-  { group: "Mobile", items: ["React Native (Expo)", "Progressive web apps"] },
-  { group: "Payments", items: ["Paystack", "Mobile Money"] },
+  { group: "Mobile", items: ["React Native (Expo)"] },
+  { group: "Payments", items: ["Mobile Money (MoMo) payment tracking"] },
   { group: "Tools", items: ["Git", "GitHub", "Vercel", "Docker", "Figma", "VS Code"] },
 ];
 
@@ -282,7 +282,7 @@ export const services = [
   },
   {
     title: "Online stores",
-    body: "Product pages, stock, orders and an admin dashboard, with WhatsApp or Paystack checkout.",
+    body: "Product pages, stock, orders and an admin dashboard, with WhatsApp checkout and MoMo payment tracking.",
   },
   {
     title: "Web apps and dashboards",

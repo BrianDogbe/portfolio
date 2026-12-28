@@ -50,18 +50,18 @@ export const projects: Project[] = [
     kind: "client",
     status: "Client project, in progress",
     summary:
-      "A complete ordering and operations system for a restaurant in Ghana, from the customer's phone to the kitchen, the rider and the owner's reports.",
+      "An ordering website and admin dashboard for a restaurant in Tema. Customers build their order on the menu and send it on WhatsApp, and staff run the orders from the admin.",
     problem:
-      "The restaurant needed more than a menu website. Orders had to reach the kitchen instantly, riders needed a simple way to deliver, and the owner needed to see money, stock and staff in one place.",
+      "Customers already ordered through WhatsApp chats and delivery apps. The restaurant wanted its own menu that customers could order from directly, with orders, prices and stock tracked in one place, while keeping WhatsApp.",
     built: [
-      "Customer website with menu, cart, scheduled pickup, delivery by GPS or area, and live order tracking",
-      "Kitchen display with a live order queue, timers and new-order alerts",
-      "Rider app (PWA) to accept deliveries, navigate and confirm drop-off with a 4-digit PIN",
-      "Admin portal for orders, refunds, menu, inventory, finance reports, staff roles and an audit log",
-      "Paystack payments and integration tests that run against a real PostgreSQL database",
+      "Menu with search, sections, dish options, photos and \"Sold out today\", plus a bag that stays on the customer's phone",
+      "Orders saved first with a number like BS-1001, then sent on WhatsApp with prices set by the database",
+      "Opening hours, closed days and a pause switch, checked by the database, so nobody can order while the kitchen is closed",
+      "Admin dashboard for orders, payments by MoMo or cash, stock, menu, hours and reviews, with quick search and new-order alerts",
+      "Ready-made WhatsApp messages for each order step, and limits that stop floods of fake orders",
     ],
-    stack: ["Next.js", "TypeScript", "PostgreSQL", "Fastify", "Socket.IO", "Zod", "Tailwind CSS", "Paystack"],
-    github: "https://github.com/BrianDogbe/bite-and-sips-platform",
+    stack: ["Next.js", "TypeScript", "Supabase", "PostgreSQL", "Tailwind CSS", "Zod"],
+    github: "https://github.com/BrianDogbe/bite-and-sips",
     shots: [
       shot("bite-and-sips", "1-home.webp", 1600, 702, "Home page"),
       shot("bite-and-sips", "2-our-story.webp", 1600, 827, "Our story"),
@@ -197,8 +197,8 @@ export const principles: Principle[] = [
   },
   {
     title: "Tested where mistakes are expensive",
-    body: "Permissions, payments and orders get automated tests, so a later change can't quietly break them.",
-    seenIn: ["skoolsync", "bite-and-sips"],
+    body: "Permissions and grading rules get automated tests, so a later change can't quietly break them.",
+    seenIn: ["skoolsync"],
   },
 ];
 
@@ -232,7 +232,7 @@ export const experience = [
     org: "Self-employed, remote",
     dates: "Jun 2026 – present",
     points: [
-      "Building Bite & Sips, a restaurant ordering platform with a customer site, kitchen display, rider app and admin portal",
+      "Building Bite & Sips, a restaurant ordering website with WhatsApp checkout and an admin dashboard for orders, stock and opening hours",
       "Built Classy Luxe, an online store and admin dashboard for a fragrance retailer in Accra",
       "Building SkoolSync, a multi-school management platform for senior high schools",
     ],

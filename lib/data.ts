@@ -63,10 +63,10 @@ export const projects: Project[] = [
     stack: ["Next.js", "TypeScript", "Supabase", "PostgreSQL", "Tailwind CSS", "Zod"],
     github: "https://github.com/BrianDogbe/bite-and-sips",
     shots: [
-      shot("bite-and-sips", "1-home.webp", 1600, 702, "Home page"),
-      shot("bite-and-sips", "2-our-story.webp", 1600, 827, "Our story"),
-      shot("bite-and-sips", "3-what-we-stand-for.webp", 1600, 839, "What we stand for"),
-      shot("bite-and-sips", "4-order-steps-and-faq.webp", 1600, 628, "How ordering works, and FAQ"),
+      shot("bite-and-sips", "1-home.webp", 1600, 753, "Home page"),
+      shot("bite-and-sips", "2-menu.webp", 1600, 599, "Menu with sections, search and price filter"),
+      shot("bite-and-sips", "3-dish-page.webp", 1600, 679, "Dish page with size options"),
+      shot("bite-and-sips", "4-admin-dashboard-dark.webp", 1600, 750, "Admin dashboard in dark theme"),
     ],
   },
   {

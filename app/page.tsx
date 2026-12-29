@@ -348,7 +348,7 @@ export default function HomePage() {
               <ul className="contact-list">
                 <li>
                   <a className="btn btn-primary" href={profile.whatsapp} target="_blank" rel="noopener noreferrer">
-                    WhatsApp {profile.phoneDisplay}
+                    WhatsApp<span className="wa-number">{" "}{profile.phoneDisplay}</span>
                   </a>
                 </li>
                 <li>

@@ -1577,9 +1577,17 @@ ol {
 
   .browser-address {
     height: 1.4rem;
-    font-size: 0.75rem;
+    font-size: 0.8125rem;
   }
 
+}
+
+/* Phones narrower than 375px: the WhatsApp button shows just "WhatsApp" so it stays on one line.
+   The full number is still in the footer, and the button opens the same chat. */
+@media (max-width: 374px) {
+  .wa-number {
+    display: none;
+  }
 }
 
 /* Wide screens: brand and the three link columns in one row. */

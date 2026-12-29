@@ -1084,10 +1084,15 @@ ol {
   margin-top: 0;
 }
 
+/* A real <button>, so it drops the browser's default grey background and Arial font. */
 .copy-email {
   min-height: 2.75rem;
   padding: 0.5rem 1.1rem;
+  background: transparent;
+  font: inherit;
   font-size: 0.9375rem;
+  font-weight: 600;
+  cursor: pointer;
 }
 
 .contact-list {

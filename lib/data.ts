@@ -14,7 +14,7 @@ export type Project = {
   problem: string;
   built: string[];
   stack: string[];
-  github: string;
+  github?: string;
   live?: string;
   /** Which screenshot to show on the home page (defaults to the first). */
   coverIndex?: number;
@@ -61,7 +61,6 @@ export const projects: Project[] = [
       "Ready-made WhatsApp messages for each order step, and limits that stop floods of fake orders",
     ],
     stack: ["Next.js", "TypeScript", "Supabase", "PostgreSQL", "Tailwind CSS", "Zod"],
-    github: "https://github.com/BrianDogbe/bite-and-sips",
     shots: [
       shot("bite-and-sips", "1-home.webp", 1600, 753, "Home page"),
       shot("bite-and-sips", "2-menu.webp", 1600, 599, "Menu with sections, search and price filter"),
@@ -86,7 +85,6 @@ export const projects: Project[] = [
       "Security built into the database with row-level security and server-checked prices",
     ],
     stack: ["Next.js", "TypeScript", "Supabase", "PostgreSQL", "Tailwind CSS", "Vercel"],
-    github: "https://github.com/BrianDogbe/classy-luxe",
     coverIndex: 7,
     shots: [
       shot("classy-luxe", "1-home.webp", 1600, 747, "Home page"),
@@ -116,7 +114,6 @@ export const projects: Project[] = [
       "42 automated tests that prove each role can only reach the data it should",
     ],
     stack: ["React", "TypeScript", "Vite", "Supabase", "PostgreSQL", "Tailwind CSS"],
-    github: "https://github.com/BrianDogbe/skoolsync",
     shots: [
       shot("skoolsync", "1-overview.webp", 1600, 745, "School overview"),
       shot("skoolsync", "2-students.webp", 1600, 747, "Students"),

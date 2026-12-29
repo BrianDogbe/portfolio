@@ -1,5 +1,5 @@
 import Link from "next/link";
-import type { Project } from "@/lib/data";
+import { profile, type Project } from "@/lib/data";
 
 type Props = {
   project: Project;
@@ -18,9 +18,19 @@ export function ProjectLinks({ project, showCaseStudy = true, tone = "light" }: 
           View project
         </Link>
       )}
-      <a className={secondary} href={project.github} target="_blank" rel="noopener noreferrer">
-        GitHub
-      </a>
+      {project.github ? (
+        <a className={secondary} href={project.github} target="_blank" rel="noopener noreferrer">
+          GitHub
+        </a>
+      ) : (
+        <a
+          className={secondary}
+          href={`mailto:${profile.email}?subject=${encodeURIComponent(`Code for ${project.name}`)}`}
+          title="Client project: the code is private, but I can walk you through it"
+        >
+          Ask about the code
+        </a>
+      )}
       {project.live && (
         <a className={secondary} href={project.live} target="_blank" rel="noopener noreferrer">
           Live site

@@ -201,11 +201,9 @@ export default function HomePage() {
               </ul>
             </figure>
             <p className="evidence-note">
-              From the SkoolSync code on{" "}
-              <a href={projects.find((p) => p.slug === evidence.project)!.github} target="_blank" rel="noopener noreferrer">
-                GitHub
-              </a>
-              .
+              From the SkoolSync code. It&rsquo;s a private client repository, so{" "}
+              <a href={`mailto:${profile.email}?subject=${encodeURIComponent("SkoolSync code")}`}>ask me</a>{" "}
+              if you&rsquo;d like a walkthrough.
             </p>
           </div>
         </div>

@@ -287,6 +287,7 @@ ol {
 
 .brand {
   display: inline-flex;
+  white-space: nowrap;
   align-items: center;
   gap: 0.65rem;
   font-family: var(--font-display);
@@ -327,6 +328,7 @@ ol {
 
 .nav-link {
   padding: 0.5rem 0.75rem;
+  white-space: nowrap;
   border-radius: var(--radius-sm);
   color: var(--on-navy-muted);
   font-weight: 500;
@@ -350,6 +352,7 @@ ol {
 
 .nav-cv {
   margin-left: 0.5rem;
+  white-space: nowrap;
   min-height: 2.5rem;
   padding: 0.45rem 1rem;
   background: var(--blue);
@@ -667,15 +670,15 @@ ol {
 
 .slideshow-dots {
   display: flex;
-  gap: 0.15rem;
   flex: none;
 }
 
-/* Each dot has a 24px tap area around an 8px mark. */
+/* Each dot has a 28 x 44px tap area around an 8px mark. The negative margin keeps the bar's height. */
 .dot {
   position: relative;
-  width: 24px;
-  height: 24px;
+  width: 28px;
+  height: 44px;
+  margin-block: -10px;
   padding: 0;
   border: 0;
   background: none;
@@ -1069,6 +1072,24 @@ ol {
   overflow-wrap: anywhere;
 }
 
+.contact-email-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem 1.25rem;
+  margin-top: 2rem;
+}
+
+.contact-email-row .contact-email {
+  margin-top: 0;
+}
+
+.copy-email {
+  min-height: 2.75rem;
+  padding: 0.5rem 1.1rem;
+  font-size: 0.9375rem;
+}
+
 .contact-list {
   margin-top: 2.5rem;
   list-style: none;
@@ -1269,6 +1290,47 @@ ol {
   margin-top: 2rem;
 }
 
+.case-study {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 2.5rem;
+  margin-bottom: 4rem;
+}
+
+.case-study h2 {
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.case-study h2 + p {
+  margin-top: 0.85rem;
+}
+
+.case-facts section + section {
+  margin-top: 2.5rem;
+}
+
+.challenge {
+  align-self: start;
+  padding: clamp(1.5rem, 4vw, 2.25rem);
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--blue);
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+}
+
+.challenge h3 {
+  margin-top: 0.85rem;
+  font-size: 1.3rem;
+  font-weight: 700;
+}
+
+.challenge p {
+  margin-top: 0.75rem;
+  max-width: 42rem;
+  color: var(--muted);
+}
+
 .project-body {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
@@ -1458,9 +1520,26 @@ ol {
     align-items: start;
   }
 
+  .case-study {
+    grid-template-columns: minmax(0, 4fr) minmax(0, 8fr);
+    gap: 4rem;
+  }
+
   .project-aside {
     position: sticky;
     top: calc(var(--header-h) + 2rem);
+  }
+}
+
+/* Just above the phone-menu width, tighten the links so the full name and the menu fit on one line. */
+@media (min-width: 720px) and (max-width: 819px) {
+  .nav-link {
+    padding-inline: 0.5rem;
+  }
+
+  .nav-cv {
+    margin-left: 0.25rem;
+    padding-inline: 0.85rem;
   }
 }
 

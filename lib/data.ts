@@ -16,6 +16,10 @@ export type Project = {
   stack: string[];
   github?: string;
   live?: string;
+  /** Case study details, shown on the project page. */
+  role?: string;
+  challenge?: { title: string; body: string };
+  current?: string;
   /** Which screenshot to show on the home page (defaults to the first). */
   coverIndex?: number;
   shots: Shot[];
@@ -33,6 +37,7 @@ export const profile = {
   cv: "/Brian-Dela-Dogbe-CV.pdf",
   availability:
     "I'm looking for a remote developer role with a team anywhere in the world, and I take on freelance projects.",
+  timezone: "Based in Ghana (GMT, UTC+0), with flexible working hours.",
 };
 
 const shot = (
@@ -61,6 +66,12 @@ export const projects: Project[] = [
       "Ready-made WhatsApp messages for each order step, and limits that stop floods of fake orders",
     ],
     stack: ["Next.js", "TypeScript", "Supabase", "PostgreSQL", "Tailwind CSS", "Zod"],
+    role: "Sole developer: I designed the site, built the menu and the admin dashboard, wrote the database and deployed it.",
+    challenge: {
+      title: "Keeping prices and stock honest",
+      body: "Anyone can change the price of a dish in their own browser before checking out, and two customers can try to buy the last portion at the same moment. So the browser only sends which dishes and how many. A single database function checks that the kitchen is open, looks up every price itself, locks each item's stock while it counts, and saves the whole order in one step or not at all. The server also allows at most 3 orders from one phone number in 10 minutes and 40 orders in total in 5 minutes, so fake orders can't use up the stock.",
+    },
+    current: "Deployed for the client to review. It hasn't launched to customers yet.",
     shots: [
       shot("bite-and-sips", "1-home.webp", 1600, 753, "Home page"),
       shot("bite-and-sips", "2-menu.webp", 1600, 599, "Menu with sections, search and price filter"),
@@ -85,6 +96,12 @@ export const projects: Project[] = [
       "Security built into the database with row-level security and server-checked prices",
     ],
     stack: ["Next.js", "TypeScript", "Supabase", "PostgreSQL", "Tailwind CSS", "Vercel"],
+    role: "Sole developer: I designed the store and the admin, built both, wrote the database and deployed it.",
+    challenge: {
+      title: "Three kinds of staff, one admin",
+      body: "The owner, managers and staff need different powers, and hiding buttons in the admin doesn't stop anyone. So the rules live in the database. Only managers and the owner can change products, prices and delivery fees. Staff can change stock only through a function that records every change. Only the owner can manage the team, and a database rule stops anyone removing or demoting the last active owner, so the business can never lock itself out of its own store.",
+    },
+    current: "Deployed for the client to review.",
     coverIndex: 7,
     shots: [
       shot("classy-luxe", "1-home.webp", 1600, 747, "Home page"),
@@ -114,6 +131,12 @@ export const projects: Project[] = [
       "42 automated tests that prove each role can only reach the data it should",
     ],
     stack: ["React", "TypeScript", "Vite", "Supabase", "PostgreSQL", "Tailwind CSS"],
+    role: "Sole developer: I designed the app, built the interface, wrote the database and its security rules, and wrote the permission tests.",
+    challenge: {
+      title: "Many schools, one database",
+      body: "Every school's students, marks and fees sit in the same database, so one mistake could show a school another school's records. The database rules check which school the signed-in person belongs to before returning any row. New staff join with their school's code and can't see any students until an admin approves them. Then 42 automated checks try to break these rules, for example a teacher promoting themselves or one school editing another's students, and fail loudly if any of them gets through.",
+    },
+    current: "Still being built, and not deployed yet.",
     shots: [
       shot("skoolsync", "1-overview.webp", 1600, 745, "School overview"),
       shot("skoolsync", "2-students.webp", 1600, 747, "Students"),

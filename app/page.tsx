@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import { CopyEmail } from "@/components/CopyEmail";
 import { HomeScrollReset } from "@/components/HomeScrollReset";
 import { ProjectLinks } from "@/components/ProjectLinks";
 import { Slideshow } from "@/components/Slideshow";
@@ -14,8 +15,22 @@ import {
   services,
   skills,
 } from "@/lib/data";
+import { siteUrl } from "@/lib/site";
 
 const projectName = (slug: string) => projects.find((p) => p.slug === slug)?.name ?? slug;
+
+// Tells search engines who this site is about, so they can link the name to these profiles.
+const personData = {
+  "@context": "https://schema.org",
+  "@type": "Person",
+  name: profile.name,
+  jobTitle: profile.role,
+  url: siteUrl,
+  email: `mailto:${profile.email}`,
+  address: { "@type": "PostalAddress", addressLocality: "Tema", addressCountry: "GH" },
+  sameAs: [profile.linkedin, profile.github],
+  knowsAbout: ["Next.js", "React", "TypeScript", "PostgreSQL", "Supabase"],
+};
 
 export default function HomePage() {
   const featured = projects.filter((p) => p.kind === "client");
@@ -25,6 +40,10 @@ export default function HomePage() {
   return (
     <>
       <HomeScrollReset />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(personData).replace(/</g, "\\u003c") }}
+      />
 
       <section className="hero" aria-labelledby="hero-title">
         <div className="wrap hero-inner">
@@ -37,7 +56,9 @@ export default function HomePage() {
               Full-stack developer in Tema, Ghana. I build ordering systems, online stores and school platforms for
               real clients, with Next.js, TypeScript and PostgreSQL.
             </p>
-            <p className="hero-meta">{profile.availability}</p>
+            <p className="hero-meta">
+              {profile.availability} {profile.timezone}
+            </p>
             <div className="hero-actions">
               <a className="btn btn-primary" href="#work">
                 See my work
@@ -117,7 +138,7 @@ export default function HomePage() {
                   </h3>
                   <p className="feature-summary">{project.summary}</p>
                   <ul className="built-list">
-                    {project.built.slice(0, 3).map((item) => (
+                    {project.built.slice(0, 2).map((item) => (
                       <li key={item}>{item}</li>
                     ))}
                   </ul>
@@ -318,9 +339,12 @@ export default function HomePage() {
               <p className="contact-lede">
                 Hiring for a remote role, or need a website or web app built? Email me and I&apos;ll get back to you.
               </p>
-              <a className="contact-email" href={`mailto:${profile.email}`}>
-                {profile.email}
-              </a>
+              <div className="contact-email-row">
+                <a className="contact-email" href={`mailto:${profile.email}`}>
+                  {profile.email}
+                </a>
+                <CopyEmail email={profile.email} className="btn btn-ghost-light copy-email" />
+              </div>
               <ul className="contact-list">
                 <li>
                   <a className="btn btn-primary" href={profile.whatsapp} target="_blank" rel="noopener noreferrer">

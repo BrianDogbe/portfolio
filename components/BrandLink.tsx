@@ -32,7 +32,7 @@ export function BrandLink() {
       <span className="brand-mark" aria-hidden="true">
         BD
       </span>
-      <span>Brian Dogbe</span>
+      <span>Brian Dela Dogbe</span>
     </Link>
   );
 }

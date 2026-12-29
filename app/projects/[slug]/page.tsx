@@ -58,12 +58,36 @@ export default async function ProjectPage({ params }: { params: Promise<Params> 
 
       <div className="section">
         <div className="wrap">
-          <div className="project-body">
-            <div className="project-aside">
+          <div className="case-study">
+            <div className="case-facts">
               <section aria-labelledby="problem-title">
                 <h2 id="problem-title">The problem</h2>
                 <p>{project.problem}</p>
               </section>
+              {project.role && (
+                <section aria-labelledby="role-title">
+                  <h2 id="role-title">My role</h2>
+                  <p>{project.role}</p>
+                </section>
+              )}
+              {project.current && (
+                <section aria-labelledby="current-title">
+                  <h2 id="current-title">Where it stands</h2>
+                  <p>{project.current}</p>
+                </section>
+              )}
+            </div>
+            {project.challenge && (
+              <section className="challenge" aria-labelledby="challenge-title">
+                <h2 id="challenge-title">The hard part</h2>
+                <h3>{project.challenge.title}</h3>
+                <p>{project.challenge.body}</p>
+              </section>
+            )}
+          </div>
+
+          <div className="project-body">
+            <div className="project-aside">
               <section aria-labelledby="built-title">
                 <h2 id="built-title">What I built</h2>
                 <ul className="built-list">

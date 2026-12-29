@@ -6,6 +6,7 @@ const pageLinks = [
   { href: "/#work", label: "Work" },
   { href: "/#about", label: "About" },
   { href: "/#services", label: "Services" },
+  { href: "/writing", label: "Writing" },
   { href: "/#contact", label: "Contact" },
 ];
 

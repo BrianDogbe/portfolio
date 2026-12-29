@@ -37,6 +37,10 @@ export const metadata: Metadata = {
     description,
     url: "/",
   },
+  // Proves to Google Search Console that this site belongs to Brian.
+  verification: {
+    google: "gkwaAf81cFcsC9LJrmAwC7Q91jimhJGZ4bxPXilNUBE",
+  },
   twitter: {
     card: "summary_large_image",
     title: "Brian Dela Dogbe | Full-stack developer",

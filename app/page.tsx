@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { CopyEmail } from "@/components/CopyEmail";
 import { HomeScrollReset } from "@/components/HomeScrollReset";
+import { PostList } from "@/components/PostList";
 import { ProjectLinks } from "@/components/ProjectLinks";
 import { Slideshow } from "@/components/Slideshow";
 import {
@@ -15,6 +16,7 @@ import {
   services,
   skills,
 } from "@/lib/data";
+import { posts } from "@/lib/posts";
 import { siteUrl } from "@/lib/site";
 
 const projectName = (slug: string) => projects.find((p) => p.slug === slug)?.name ?? slug;
@@ -321,6 +323,16 @@ export default function HomePage() {
               Message me on WhatsApp
             </a>
           </div>
+        </div>
+      </section>
+
+      <section id="writing" className="section section-alt" aria-labelledby="writing-title">
+        <div className="wrap">
+          <div className="section-head">
+            <h2 id="writing-title">Writing</h2>
+            <p>Short notes on problems I&apos;ve solved in real projects.</p>
+          </div>
+          <PostList posts={posts.slice(0, 2)} />
         </div>
       </section>
 

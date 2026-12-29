@@ -1,5 +1,6 @@
 import type { MetadataRoute } from "next";
 import { projects } from "@/lib/data";
+import { posts } from "@/lib/posts";
 import { siteUrl } from "@/lib/site";
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -9,6 +10,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
       url: `${siteUrl}/projects/${p.slug}`,
       changeFrequency: "monthly" as const,
       priority: 0.8,
+    })),
+    { url: `${siteUrl}/writing`, changeFrequency: "monthly", priority: 0.6 },
+    ...posts.map((p) => ({
+      url: `${siteUrl}/writing/${p.slug}`,
+      lastModified: p.date,
+      changeFrequency: "yearly" as const,
+      priority: 0.6,
     })),
   ];
 }

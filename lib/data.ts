@@ -51,21 +51,22 @@ const shot = (
 export const projects: Project[] = [
   {
     slug: "bite-and-sips",
-    name: "Bite & Sips",
+    name: "Nenase Bites & Sips",
     kind: "client",
     status: "Client project, in progress",
     summary:
-      "An ordering website and admin dashboard for a restaurant in Tema. Customers build their order on the menu and send it on WhatsApp, and staff run the orders from the admin.",
+      "An ordering website and admin dashboard for a restaurant in Tema. Customers build their order on the menu, send it on WhatsApp and pay by Mobile Money, and staff run the orders from the admin.",
     problem:
       "Customers already ordered through WhatsApp chats and delivery apps. The restaurant wanted its own menu that customers could order from directly, with orders, prices and stock tracked in one place, while keeping WhatsApp.",
     built: [
-      "Menu with search, sections, dish options, photos and \"Sold out today\", plus a bag that stays on the customer's phone",
+      "Menu with sections, photos and \"Sold out today\", a search that forgives spelling mistakes, and dishes with several options in any mix",
       "Orders saved first with a number like BS-1001, then sent on WhatsApp with prices set by the database",
-      "Opening hours, closed days and a pause switch, checked by the database, so nobody can order while the kitchen is closed",
-      "Admin dashboard for orders, payments by MoMo or cash, stock, menu, hours and reviews, with quick search and new-order alerts",
-      "Ready-made WhatsApp messages for each order step, and limits that stop floods of fake orders",
+      "Pay first by Mobile Money: the kitchen starts once the payment arrives, and staff record it in the admin",
+      "Installs on a phone's home screen like an app, with a page for when the customer is offline",
+      "New-order alerts for staff with a chime and phone notifications, even when the admin is closed",
+      "Opening hours, closed days and a pause switch, checked by the database, plus limits that stop floods of fake orders",
     ],
-    stack: ["Next.js", "TypeScript", "Supabase", "PostgreSQL", "Tailwind CSS", "Zod"],
+    stack: ["Next.js", "TypeScript", "Supabase", "PostgreSQL", "Tailwind CSS", "Zod", "Web Push"],
     role: "Sole developer: I designed the site, built the menu and the admin dashboard, wrote the database and deployed it.",
     challenge: {
       title: "Keeping prices and stock honest",
@@ -252,7 +253,7 @@ export const experience = [
     org: "Self-employed, remote",
     dates: "Jun 2026 – present",
     points: [
-      "Building Bite & Sips, a restaurant ordering website with WhatsApp checkout and an admin dashboard for orders, stock and opening hours",
+      "Building Nenase Bites & Sips, a restaurant ordering website with WhatsApp ordering, Mobile Money pay-first and an admin dashboard for orders, stock and opening hours",
       "Built Classy Luxe, an online store and admin dashboard for a fragrance retailer in Accra",
       "Building SkoolSync, a multi-school management platform for senior high schools",
     ],

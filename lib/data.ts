@@ -74,10 +74,10 @@ export const projects: Project[] = [
     },
     current: "Deployed for the client to review. It hasn't launched to customers yet.",
     shots: [
-      shot("bite-and-sips", "1-home.webp", 1600, 753, "Home page"),
-      shot("bite-and-sips", "2-menu.webp", 1600, 599, "Menu with sections, search and price filter"),
-      shot("bite-and-sips", "3-dish-page.webp", 1600, 679, "Dish page with size options"),
-      shot("bite-and-sips", "4-admin-dashboard-dark.webp", 1600, 750, "Admin dashboard in dark theme"),
+      shot("bite-and-sips", "1-home.webp", 1600, 755, "Home page"),
+      shot("bite-and-sips", "2-menu.webp", 1600, 750, "Menu with sections, search and the four ordering steps"),
+      shot("bite-and-sips", "3-dish-page.webp", 1600, 754, "Dish page where customers choose how many of each option"),
+      shot("bite-and-sips", "4-admin-dashboard-dark.webp", 1600, 694, "Admin dashboard in dark theme, with sales figures blurred"),
     ],
   },
   {
